@@ -1,0 +1,15 @@
+C:\Users\HP-PC\OneDrive\Documents\C# practise\bin\Debug\net10.0\C# practise.exe
+C:\Users\HP-PC\OneDrive\Documents\C# practise\bin\Debug\net10.0\C# practise.deps.json
+C:\Users\HP-PC\OneDrive\Documents\C# practise\bin\Debug\net10.0\C# practise.runtimeconfig.json
+C:\Users\HP-PC\OneDrive\Documents\C# practise\bin\Debug\net10.0\C# practise.dll
+C:\Users\HP-PC\OneDrive\Documents\C# practise\bin\Debug\net10.0\C# practise.pdb
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.AssemblyInfoInputs.cache
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.AssemblyInfo.cs
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.csproj.CoreCompileInputs.cache
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.sourcelink.json
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.dll
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\refint\C# practise.dll
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.pdb
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\C# practise.genruntimeconfig.cache
+C:\Users\HP-PC\OneDrive\Documents\C# practise\obj\Debug\net10.0\ref\C# practise.dll
