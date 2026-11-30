@@ -1,8 +1,8 @@
 ﻿using csharpPractice.Day1;
 
-int [] numbers = {1,31,3,4,2,5};
+// int [] numbers = {1,31,3,4,2,5};
 
-Console.WriteLine(SecondLargest.FirstSecond([6,31,3,4,2,5]));
+// Console.WriteLine(SecondLargest.FirstSecond([6,31,3,4,2,5]));
 
 // printing elements in the array
 
@@ -47,3 +47,16 @@ Console.WriteLine(SecondLargest.FirstSecond([6,31,3,4,2,5]));
 // {
 //     Console.WriteLine(result);
 // }
+
+// Creating and working with multi-dimensional array
+
+int [,] sales =
+
+{
+    {120, 32, 36},
+    {92,43,23},
+    {64, 21, 65}
+
+};
+
+Console.WriteLine(sales[1,2]);
