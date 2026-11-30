@@ -1,5 +1,8 @@
-﻿
+﻿using csharpPractice.Day1;
+
 int [] numbers = {1,31,3,4,2,5};
+
+Console.WriteLine(SecondLargest.FirstSecond([6,31,3,4,2,5]));
 
 // printing elements in the array
 
