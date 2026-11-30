@@ -24,11 +24,23 @@ int [] numbers = {1,31,3,4,2,5};
 
 // Sorting in array 
 
-numbers.Sort();
+// numbers.Sort();
 
-foreach(int number in numbers)
-{
-    Console.WriteLine(number);
-}
+// foreach(int number in numbers)
+// {
+//     Console.WriteLine(number);
+// }
 
+//using array.Find
 
+// int even = Array.Find(numbers, n=>n%2==0);
+
+// Console.WriteLine(even);
+
+// Console.WriteLine("----------");
+// int [] results = Array.FindAll(numbers, n=>n%2==0);
+
+// foreach(int result in results)
+// {
+//     Console.WriteLine(result);
+// }
