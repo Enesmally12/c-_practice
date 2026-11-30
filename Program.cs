@@ -53,7 +53,7 @@
 int [,] sales =
 
 {
-    {120, 32, 36},
+    {12, 32, 36},
     {92,43,23},
     {64, 21, 65}
 
@@ -72,14 +72,31 @@ int [,] sales =
 
 // Adding the elements in the 2D array
 
-int sum = 0;
+// int sum = 0;
 
-for(int row = 0; row<sales.GetLength(0); row++)
+// for(int row = 0; row<sales.GetLength(0); row++)
+// {
+//     for(int col = 0; col<sales.GetLength(1); col++)
+//     {
+//         sum+= sales[row,col];
+//     }
+
+//     Console.WriteLine(sum);
+// }
+
+//finding the maximum 
+
+int max = sales[0,0];
+
+for(int row= 0; row<sales.GetLength(0); row++)
 {
     for(int col = 0; col<sales.GetLength(1); col++)
     {
-        sum+= sales[row,col];
+        if(sales[row,col] > max)
+        {
+            max = sales[row,col];
+        }
     }
-
-    Console.WriteLine(sum);
 }
+
+Console.WriteLine(max);
