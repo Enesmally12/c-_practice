@@ -60,3 +60,13 @@ int [,] sales =
 };
 
 Console.WriteLine(sales[1,2]);
+
+// looping through the 2D array
+
+for(int row = 0; row<sales.GetLength(0); row++)
+{
+    for(int col = 0; col<sales.GetLength(1); col++)
+    {
+        Console.WriteLine(sales[row,col]);
+    }
+}
