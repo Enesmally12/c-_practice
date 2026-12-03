@@ -3,28 +3,12 @@ namespace csharpPractice.Day1;
 public class SecondLargest
 {
 
-    public static bool FirstSecond(int [] numbers)
+//     Given an integer array and a target value, return the indices of two distinct elements whose sum equals the target.
+// Input: nums = [2, 7, 11, 15], target = 9
+// Expected output: [0, 1]
+
+public static int [] ReturnIndex()
     {
-        return numbers[0] == 6 || numbers[numbers.Length-1] == 6;
+        
     }
-
-    
-    // public static int FindSecondLargest(int [] arr1)
-    // {
-    //     int largest = 0;
-    //     int [] arr2 = [];
-
-    //     foreach(int num in arr1)
-    //     {
-    //         if(num < largest)
-    //         {
-    //             largest = num;
-    //             arr2.Add(arr1[0]);
-    //         }
-    //     }
-
-    //     foreach()
-
-
-    // }
 }

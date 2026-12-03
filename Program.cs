@@ -84,19 +84,20 @@ int [,] sales =
 //     Console.WriteLine(sum);
 // }
 
-//finding the maximum 
+//finding the maximum IN 2D array 
 
-int max = sales[0,0];
+// int max = sales[0,0];
 
-for(int row= 0; row<sales.GetLength(0); row++)
-{
-    for(int col = 0; col<sales.GetLength(1); col++)
-    {
-        if(sales[row,col] > max)
-        {
-            max = sales[row,col];
-        }
-    }
-}
+// for(int row= 0; row<sales.GetLength(0); row++)
+// {
+//     for(int col = 0; col<sales.GetLength(1); col++)
+//     {
+//         if(sales[row,col] > max)
+//         {
+//             max = sales[row,col];
+//         }
+//     }
+// }
 
-Console.WriteLine(max);
+// Console.WriteLine(max);
+
