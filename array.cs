@@ -1,3 +1,2 @@
-namespace Pratise.csharp;
 
 

@@ -1,4 +1,13 @@
-﻿using csharpPractice.Day1;
+﻿using csharpPractice;
+
+
+int [] numbers = {1,1,2,2,3,4,4,5};
+
+int count = RemoveDuplicate.removeDuplicate(numbers);
+
+Console.WriteLine(count);
+
+
 
 // int [] numbers = {1,31,3,4,2,5};
 
@@ -50,14 +59,14 @@
 
 // Creating and working with multi-dimensional array
 
-int [,] sales =
+// int [,] sales =
 
-{
-    {12, 32, 36},
-    {92,43,23},
-    {64, 21, 65}
+// {
+//     {12, 32, 36},
+//     {92,43,23},
+//     {64, 21, 65}
 
-};
+// };
 // Console.WriteLine(sales[1,2]);
 
 // // looping through the 2D array
@@ -100,4 +109,7 @@ int [,] sales =
 // }
 
 // Console.WriteLine(max);
+
+//******//
+
 
