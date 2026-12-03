@@ -4,7 +4,7 @@ namespace csharpPractice.Day1;
 
 public class TwoSum
 {
-    public static int [] TwoSum(int[] nums, int target)
+    public static int [] Twoum(int[] nums, int target)
     {
         int [] result = { };
         Dictionary<int, int> numbers = new Dictionary<int, int>();
