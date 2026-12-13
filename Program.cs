@@ -1,11 +1,11 @@
 ﻿using csharpPractice;
 
 
-int [] numbers = {1,1,2,2,3,4,4,5};
+// int [] height = {1, 8, 6, 2, 5, 4, 8, 3, 7};
 
-int count = RemoveDuplicate.removeDuplicate(numbers);
+// int max = maxArea.FindMaxArea(height);
 
-Console.WriteLine(count);
+// Console.WriteLine(max);
 
 
 
@@ -112,4 +112,9 @@ Console.WriteLine(count);
 
 //******//
 
+// Working with strings 
+
+String name  = "Deinma";
+
+Console.WriteLine(name.Length);
 
