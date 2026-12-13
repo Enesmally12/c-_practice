@@ -116,5 +116,11 @@
 
 String name  = "Deinma";
 
-Console.WriteLine(name.Length);
+// Console.WriteLine(name.Length);
 
+// looping through a string 
+
+for(int i=0; i<name.Length; i++)
+{
+    Console.WriteLine(name[i]);
+}
