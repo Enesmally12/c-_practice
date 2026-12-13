@@ -114,13 +114,31 @@
 
 // Working with strings 
 
+
+// // Console.WriteLine(name.Length);
+
+// // looping through a string 
+
+// for(int i=0; i<name.Length; i++)
+// {
+//     Console.WriteLine(name[i]);
+// }
+
 String name  = "Deinma";
 
-// Console.WriteLine(name.Length);
+ string result = "";
 
-// looping through a string 
+ for(int i = 0; i< name.Length; i++ )
 
-for(int i=0; i<name.Length; i++)
 {
-    Console.WriteLine(name[i]);
+    if(name.Contains("e"))
+    {
+        result += name[i];
+    }
+    else
+    {
+        result = "E not found.";
+    }
 }
+
+Console.WriteLine(result);
